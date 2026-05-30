@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Nails Center – Salón de Belleza en Santo Domingo</title>
+    <meta name="description" content="Salón de belleza premium en Santo Domingo. Manicura, pedicura, extensiones de uñas, maquillaje profesional y más. Reserva tu cita en línea.">
+    <meta name="keywords" content="salón de belleza Santo Domingo, manicura Santo Domingo, uñas acrilicas, nail art, maquillaje profesional, pedicura spa, glamour nails">
+    <meta name="robots" content="index, follow">
+    <meta property="og:title" content="Glamour Nails Center – Santo Domingo">
+    <meta property="og:description" content="Belleza de alto nivel en Santo Domingo. Reserva tu cita online.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_DO">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ─── HEADER ──────────────────────────────── -->
+<header>
+    <div class="logo" onclick="showHome()">
+        <h1>Glamour Nails</h1>
+        <p>Center · Santo Domingo</p>
+    </div>
+    <nav>
+        <button class="nav-btn" data-section="services">Servicios</button>
+        <button class="nav-btn" data-section="gallery">Galería</button>
+        <button class="nav-btn" data-section="about">Nosotros</button>
+        <button class="nav-btn" data-section="contact">Contacto</button>
+        <button class="nav-cta" onclick="goToServices()">Reservar Cita</button>
+    </nav>
+    <button class="hamburger" id="menuBtn" aria-label="Menú">
+        <span></span><span></span><span></span>
+    </button>
+</header>
+
+<!-- Mobile nav -->
+<div class="mobile-nav" id="mobileNav">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <button class="nav-btn" data-section="services" data-mobile="1">Servicios</button>
+    <button class="nav-btn" data-section="gallery" data-mobile="1">Galería</button>
+    <button class="nav-btn" data-section="about" data-mobile="1">Nosotros</button>
+    <button class="nav-btn" data-section="contact" data-mobile="1">Contacto</button>
+    <button class="nav-cta" onclick="mobileGoBook()">Reservar Cita</button>
+</div>
+
+<!-- ─── HOME / HERO ─────────────────────────── -->
+<div id="homeView">
+    <div class="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-lines"></div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Experiencia Premium · Santo Domingo</p>
+            <h2>Tu mejor <em>versión</em><br>comienza aquí</h2>
+            <p class="hero-sub">Belleza de alto nivel. Atención exclusiva. Resultados que enamoran.</p>
+            <div class="hero-actions">
+                <button class="btn-primary" onclick="goToServices()">Reservar Cita</button>
+                <button class="btn-outline" onclick="showSection('gallery')">Ver Galería</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number">3+</span>
+                    <span class="stat-label">Años de experiencia</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">2k+</span>
+                    <span class="stat-label">Clientas satisfechas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Especialistas</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-number">★ 4.9</span>
+                    <span class="stat-label">Calificación</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ─── SECTIONS ─────────────────────────────── -->
+<div id="sectionsContainer">
+
+    <!-- SERVICES -->
+    <div id="services" class="section">
+        <div class="section-hero">
+            <p class="section-eyebrow">Lo que ofrecemos</p>
+            <h2 class="section-title">Nuestros Servicios</h2>
+        </div>
+        <div class="content">
+            <div id="servicesView" class="services-grid"></div>
+            <div id="bookingForm"></div>
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div id="gallery" class="section">
+        <div class="section-hero">
+            <p class="section-eyebrow">Nuestro trabajo</p>
+            <h2 class="section-title">Galería</h2>
+        </div>
+        <p class="gallery-intro">Cada trabajo refleja nuestra dedicación a la excelencia y al detalle.</p>
+        <div class="gallery-grid">
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=800&q=80" alt="Manicura Artística" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Manicura Artística</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&crop=entropy&sig=1" alt="Nail Art" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:hue-rotate(30deg);">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Nail Art</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&crop=entropy&sig=2" alt="Extensiones Gel" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:hue-rotate(200deg) saturate(0.8);">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Extensiones Gel</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Maquillaje Pro" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Maquillaje Pro</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80" alt="Tratamiento Facial" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Tratamiento Facial</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80" alt="Pedicura Spa" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Pedicura Spa</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80&crop=entropy&sig=3" alt="Diseño Especial" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;filter:hue-rotate(300deg) saturate(1.2);">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Diseño Especial</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1560869713-7d0a29430803?w=600&q=80" alt="Masaje Relajante" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Masaje Relajante</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="https://images.unsplash.com/photo-1522338242992-e1a54906a8da?w=600&q=80" alt="Spa & Relajación" style="width:100%;height:100%;object-fit:cover;position:absolute;inset:0;">
+                <div class="gallery-inner" style="background:rgba(0,0,0,0.2);"><div class="gallery-label" style="color:#fff;text-shadow:0 1px 4px rgba(0,0,0,0.8);">Spa & Relajación</div></div>
+                <div class="gallery-overlay"><span>Ver más</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT -->
+    <div id="about" class="section">
+        <div class="section-hero">
+            <p class="section-eyebrow">Conócenos</p>
+            <h2 class="section-title">Nuestra Historia</h2>
+        </div>
+        <div class="content">
+            <div class="about-layout">
+                <div class="about-block">
+                    <h4>Más de 3 años<br>transformando vidas</h4>
+                    <p>Glamour Nails Center nació en Santo Domingo con una visión clara: llevar la belleza de lujo a cada mujer que cruce nuestra puerta. Desde el primer día, nos propusimos crear un espacio donde la elegancia, la técnica y el cuidado personal se unan de manera perfecta.</p>
+                    <p>Nuestro equipo de especialistas se forma continuamente en las últimas técnicas del mundo de la belleza, para ofrecerte siempre lo mejor y más innovador del sector.</p>
+                </div>
+                <div class="about-block">
+                    <h4>Nuestra<br>misión</h4>
+                    <p>Creemos que cada persona merece sentirse extraordinaria. Por eso, cada servicio que ofrecemos está diseñado con atención al detalle, productos de primera calidad y una atención personalizada que hace que tu visita sea una experiencia única e irrepetible.</p>
+                    <p>No solo te cambiamos el look — transformamos cómo te sientes contigo misma.</p>
+                </div>
+            </div>
+
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-text">Nuestro equipo</div>
+                <div class="divider-line"></div>
+            </div>
+
+            <div class="team-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="team-card">
+                    <div class="team-avatar">👩‍🦱</div>
+                    <div class="team-name">María Rodríguez</div>
+                    <div class="team-role">Directora & Nail Artist</div>
+                    <div class="team-bio">Fundadora del centro, especializada en nail art y extensiones de uñas.</div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👩‍🦰</div>
+                    <div class="team-name">Sofía Martínez</div>
+                    <div class="team-role">Esteticista</div>
+                    <div class="team-bio">Experta en tratamientos faciales y corporales. Certificada en técnicas europeas de skincare.</div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">👩</div>
+                    <div class="team-name">Valeria Cruz</div>
+                    <div class="team-role">Maquilladora Profesional</div>
+                    <div class="team-bio">Artista del maquillaje especialista en eventos, bodas y ocasiones especiales.</div>
+                </div>
+            </div>
+
+            <div class="divider">
+                <div class="divider-line"></div>
+                <div class="divider-text">Lo que dicen nuestras clientas</div>
+                <div class="divider-line"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"El mejor salón de Santo Domingo. María hace unas extensiones perfectas y la atención es inigualable. Llevo 2 años viniendo y nunca me han decepcionado."</p>
+                    <div class="testimonial-author"><strong>Ana Pérez</strong>Cliente desde 2022</div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"Vine para mi boda y quedé absolutamente enamorada del maquillaje. Valeria es un genio del color. Mis fotos quedaron preciosas."</p>
+                    <div class="testimonial-author"><strong>Gabriela Santos</strong>Novia 2024</div>
+                </div>
+                <div class="testimonial">
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"El tratamiento facial con Sofía transformó mi piel en 3 sesiones. Ambiente lujoso, precios justos y resultados reales. 100% recomendado."</p>
+                    <div class="testimonial-author"><strong>Daniela Flores</strong>Cliente frecuente</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div id="contact" class="section">
+        <div class="section-hero">
+            <p class="section-eyebrow">Encuéntranos</p>
+            <h2 class="section-title">Contacto</h2>
+        </div>
+        <div class="content">
+            <div class="contact-layout">
+                <div class="contact-block">
+                    <h4>Información de contacto</h4>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div class="contact-detail">
+                            <h5>Dirección</h5>
+                            <p>Glamour Nails Center<br>Calle 48, Santo Domingo, D.N.</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div class="contact-detail">
+                            <h5>Teléfono / WhatsApp</h5>
+                            <p><a href="tel:+18094981301" style="color:inherit;text-decoration:none;">+1 (809) 498-1301</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕐</div>
+                        <div class="contact-detail">
+                            <h5>Horarios</h5>
+                            <div class="hours-list">
+                                <div class="hours-row"><span class="hours-day">Lunes – Viernes</span><span class="hours-time">9:00 AM – 7:00 PM</span></div>
+                                <div class="hours-row"><span class="hours-day">Sábado</span><span class="hours-time">10:00 AM – 6:00 PM</span></div>
+                                <div class="hours-row"><span class="hours-day">Domingo</span><span class="hours-closed">Cerrado</span></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" class="social-btn" title="Instagram">📸</a>
+                        <a href="#" class="social-btn" title="Facebook">📘</a>
+                        <a href="#" class="social-btn" title="TikTok">🎵</a>
+                        <a href="https://wa.me/18094981301" class="social-btn" title="WhatsApp">💬</a>
+                    </div>
+                </div>
+
+                <div>
+                    <div class="map-placeholder">
+                        <div class="map-inner">
+                            <span>📍</span>
+                            <p style="margin-bottom:12px;font-size:14px;color:var(--text);">Glamour Nails Center · Santo Domingo</p>
+                            <a href="https://maps.app.goo.gl/3iv7ubmEYhKaayhH6" target="_blank">Abrir en Google Maps →</a>
+                        </div>
+                    </div>
+
+                    <div style="background:var(--bg2);border:1px solid var(--border);border-top:none;padding:28px;">
+                        <p style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;">Política de cancelación</p>
+                        <p style="font-size:13px;color:var(--muted);line-height:1.8;">Puedes cancelar o reprogramar tu cita con <strong style="color:var(--text);">24 horas de anticipación</strong> sin ningún cargo. Cancelaciones con menos de 24 horas podrían generar un cargo del 50% del servicio. Para cancelar, comunícate por WhatsApp o email.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ADMIN -->
+    <div id="admin" class="section">
+        <div id="adminLoginWrap"></div>
+        <div id="adminPanelWrap" style="display:none;"></div>
+    </div>
+
+</div><!-- end sectionsContainer -->
+
+<!-- CITAS MODAL (oculto, acceso por código secreto) -->
+<div id="citasModal" style="display:none;position:fixed;inset:0;z-index:500;background:rgba(8,8,8,0.97);overflow-y:auto;">
+    <div style="max-width:900px;margin:0 auto;padding:32px 24px 80px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:32px;border-bottom:1px solid var(--border);padding-bottom:20px;">
+            <div>
+                <p style="font-size:10px;letter-spacing:5px;text-transform:uppercase;color:var(--gold);margin-bottom:6px;">Panel de gestión</p>
+                <h2 style="font-family:var(--serif);font-size:28px;font-weight:300;color:#fff;">Mis Citas</h2>
+            </div>
+            <button onclick="closeCitasModal()" style="background:none;border:1px solid var(--border);color:var(--muted);width:40px;height:40px;cursor:pointer;font-size:18px;transition:all 0.2s;" onmouseover="this.style.borderColor='var(--gold)';this.style.color='var(--gold)'" onmouseout="this.style.borderColor='var(--border)';this.style.color='var(--muted)'">✕</button>
+        </div>
+        <div id="citasLoginWrap">
+            <div class="appt-login">
+                <div style="font-size:36px;margin-bottom:16px;">🔑</div>
+                <h3>Acceso al panel</h3>
+                <p>Ingresa el PIN para ver y gestionar las citas</p>
+                <div class="form-group">
+                    <input type="password" id="citasPin" placeholder="••••" style="text-align:center;font-size:20px;letter-spacing:8px;" maxlength="6" onkeydown="if(event.key==='Enter')checkCitasPin()">
+                </div>
+                <button class="submit-btn" onclick="checkCitasPin()">Entrar</button>
+                <div id="citasPinError" style="color:#c44;font-size:12px;margin-top:12px;display:none;">PIN incorrecto. Intenta de nuevo.</div>
+            </div>
+        </div>
+        <div id="citasPanelWrap" style="display:none;">
+            <div id="citasPanelInner"></div>
+        </div>
+    </div>
+</div>
+
+
+
+<!-- ─── FOOTER ───────────────────────────────── -->
+<footer>
+    <div class="footer-logo">Glamour Nails Center</div>
+    <div class="footer-copy">© 2026 Glamour Nails Center. Todos los derechos reservados.</div>
+    <div class="footer-policy">
+        <a href="#">Política de privacidad</a>
+        <a href="#">Términos de uso</a>
+        <a href="#" onclick="event.preventDefault();openCitasModal();" style="opacity:0.2;font-size:10px;letter-spacing:1px;">⚙</a>
+    </div>
+</footer>
+
+<!-- ─── WHATSAPP ──────────────────────────────── -->
+<div class="whatsapp-wrap">
+    <div class="whatsapp-bubble">¡Hola! ¿En qué te puedo ayudar? 😊</div>
+    <a href="https://wa.me/18094981301?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20cita" class="whatsapp-float" target="_blank" title="Escríbenos por WhatsApp">💬</a>
+</div>
+
+<!-- ─── TOAST ─────────────────────────────────── -->
+<div class="toast" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
